@@ -178,6 +178,12 @@
     font-weight: 700;
 }
 
+/* typography.css nạp sau cùng và ép mọi li trong .module-page canh trái;
+   thêm .module-page để rule này mạnh hơn, nhãn canh giữa dưới chấm tròn */
+.module-page .so-progress li {
+    text-align: center;
+}
+
 .so-progress small {
     color: #a0661a;
     font-size: .68rem;

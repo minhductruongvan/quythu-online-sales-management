@@ -1573,16 +1573,16 @@
     line-height: 1.35;
 }
 
-#staff-orders-page .order-table th:nth-child(1) { width: 10%; }
-#staff-orders-page .order-table th:nth-child(2) { width: 17%; }
-#staff-orders-page .order-table th:nth-child(3) { width: 11%; }
+#staff-orders-page .order-table th:nth-child(1) { width: 15%; }
+#staff-orders-page .order-table th:nth-child(2) { width: 15%; }
+#staff-orders-page .order-table th:nth-child(3) { width: 10%; }
 #staff-orders-page .order-table th:nth-child(4) { width: 11%; }
 #staff-orders-page .order-table th:nth-child(5) { width: 14%; }
 #staff-orders-page .order-table th:nth-child(6) { width: 14%; }
-#staff-orders-page .order-table th:nth-child(7) { width: 13%; }
+#staff-orders-page .order-table th:nth-child(7) { width: 11%; }
 #staff-orders-page .order-table th:nth-child(8) { width: 10%; }
 
-#staff-orders-page .order-table td:nth-child(1),
+/* Cột Mã đơn được xuống dòng (giờ / ngày) khi hẹp, để không tràn sang cột Khách hàng */
 #staff-orders-page .order-table td:nth-child(4),
 #staff-orders-page .order-table td:nth-child(8) {
     white-space: nowrap;

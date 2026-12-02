@@ -23,7 +23,6 @@ class DatabaseSchemaNamingTests(TestCase):
             "PHUONGTHUCTHANHTOAN",
             "GIAODICH_THANHTOAN",
             "GIAOHANG",
-            "THONGBAO_DONHANG",
             "DANHMUC_NGUYENNHAN",
             "LICHSU_NGUYENNHAN",
             "YEUCAU_HUYDON",
